@@ -1,0 +1,58 @@
+body {
+  background-color: rgb(211, 211, 247);
+}
+
+h1 {
+  color: white;
+  text-align: center;
+  padding: 15px;
+  background-color: rgb(54, 54, 230);
+  font-size: 30px;
+  border-radius: 15px;
+}
+
+p {
+  text-align: center;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+img {
+  width: 300px;
+  height: 280px;
+}
+
+#car {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+
+h2 {
+  color: rgb(102, 72, 247);
+  padding: 10px;
+  text-align: left;
+  margin-top: -10px;
+}
+
+h3 {
+  background-color: rgb(177, 173, 223);
+  color: white;
+  padding: 10px;
+  text-align: center;
+  margin-top: -10px;
+}
+
+table {
+  background-color: white;
+  width: 60%;
+  justify-content: center;
+  text-align: center;
+}
+
+form {
+  width: 350px;
+  background: rgb(177, 173, 223);
+  padding: 10px;
+  border-radius: 10px;
+}
